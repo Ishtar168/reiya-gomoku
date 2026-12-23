@@ -5,7 +5,7 @@ A compact 12×12 free-style Gomoku engine in C++17, with a small self-trained ne
 **This is a final course project for *High-Level Language Programming* at Tongji University, December 2026, by Yunran Wang (王韵然).** It is student work, not peer reviewed, and does not represent the views of the university.
 
 - **Technical report:** [paper/reiya.pdf](paper/reiya.pdf)
-- **Proof that Black wins the prescribed opening:** [proof/black_win.pdf](proof/black_win.pdf)
+- **Proof that Black wins the prescribed opening:** [proof/black_win.pdf](proof/black_win.pdf) · [中文版](proof/black_win_zh.pdf)
 
 The first league submission scored 151 wins, 1 draw and 0 losses. As White, the engine still loses to the strongest programs we tried, because the opening is a proved win for Black.
 
@@ -65,6 +65,6 @@ The file format is described at the top of `verify.cpp`. Our own strategy file i
 
 ## Acknowledgements
 
-We studied the open-source engine [Rapfi](https://github.com/dotb1ue/rapfi) (GPL-3.0). Reiya does not copy its code, but uses several of its ideas, some move-ordering ratios and formula shapes; the header of `src/reiya.cpp` lists them. An older version of ours with a Rapfi-derived core scored the first generation of training positions and part of the opening analysis. The project was developed with AI assistance.
+We studied the open-source engine [Rapfi](https://github.com/dotb1ue/rapfi) (GPL-3.0). Reiya does not copy its code, but uses several of its ideas, some move-ordering ratios and formula shapes; the header of `src/reiya.cpp` lists them. An older version of ours with a Rapfi-derived core scored the first generation of training positions and part of the opening analysis, and the search that found Black's winning replies used the same core. The project was developed with AI assistance.
 
 No licence has been chosen yet, so please ask before reusing the code.
