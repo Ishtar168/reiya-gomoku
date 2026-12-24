@@ -1,0 +1,2 @@
+proof/lean/book.txt -text -diff
+*.bin binary

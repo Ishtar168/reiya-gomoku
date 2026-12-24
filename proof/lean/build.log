@@ -1,0 +1,22 @@
+ℹ [5/10] Replayed Geometry
+info: ././././Geometry.lean:38:0: 'Reiya.windows_spec' depends on axioms: [propext, Quot.sound]
+⚠ [6/10] Replayed Sound
+warning: ././././Sound.lean:15:2: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+warning: ././././Sound.lean:38:4: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+warning: ././././Sound.lean:71:2: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+warning: ././././Sound.lean:86:4: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+warning: ././././Sound.lean:89:4: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+warning: ././././Sound.lean:106:4: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+warning: ././././Sound.lean:116:30: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+warning: ././././Sound.lean:116:56: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+warning: ././././Sound.lean:123:2: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+warning: ././././Sound.lean:149:41: The `grind` tactic is experimental and still under development. Avoid using it in production projects.
+ℹ [7/10] Replayed Rules
+info: ././././Rules.lean:78:0: 'Reiya.fromCheck' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8/10] Replayed Evidence
+info: ././././Evidence.lean:7:0: 'Reiya.computation' depends on axioms: [propext, Lean.ofReduceBool]
+ℹ [9/10] Built Result
+info: ././././Result.lean:14:0: 'Reiya.fromCheck' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Result.lean:15:0: 'Reiya.reiya_black_wins' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+info: ././././Result.lean:16:0: 'Reiya.first_4_4' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]
+Build completed successfully.

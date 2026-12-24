@@ -1,0 +1,22 @@
+name = "Reiya"
+version = "0.1.0"
+defaultTargets = ["Result"]
+
+[[lean_lib]]
+name = "Game"
+precompileModules = true
+
+[[lean_lib]]
+name = "Sound"
+
+[[lean_lib]]
+name = "Evidence"
+
+[[lean_lib]]
+name = "Result"
+
+[[lean_lib]]
+name = "Rules"
+
+[[lean_lib]]
+name = "Geometry"
